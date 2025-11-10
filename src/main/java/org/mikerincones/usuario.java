@@ -1,16 +1,14 @@
-package org.example;
+package org.mikerincones;
 
-import java.util.Date;
+public class Usuario {
 
-public class user {
-
-    public static String COMPANY_NAME = "OpenAI";
+    public static final String COMPANY_NAME = "OpenAI";
 
     private String username;
     private String email;
     private int age;
 
-    public user(String username, String email) {
+    public usuario(String username, String email) {
         this.username = username;
         this.email = email;
     }
